@@ -1,0 +1,2 @@
+[functions.search-web]
+verify_jwt = false
